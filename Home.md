@@ -1,2 +1,1 @@
-
-I need help finding the script! I'm creating a game in roblox studio and I need to find out how the twin service works! I searched the entire Internet and didn't find a single working option! please send a script adapted for the models! Thank you for understanding!
+ 
